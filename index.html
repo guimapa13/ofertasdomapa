@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas do Mapa | Achadinhos com desconto todo dia</title>
+<meta name="description" content="Canal grátis no Telegram com os melhores achadinhos da internet: eletrônicos, moda, academia e casa, com desconto de verdade.">
+<meta property="og:title" content="Ofertas do Mapa | Achadinhos todo dia">
+<meta property="og:description" content="Entre grátis no canal e receba as melhores ofertas da internet no seu celular.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel: troque SEU_PIXEL_ID pelo número do seu pixel -->
+<script>
+  window.PIXEL_ID = "SEU_PIXEL_ID";
+  if (/^\d+$/.test(window.PIXEL_ID)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+</script>
+
+<style>
+  :root {
+    --verde: #14b8a6; --verde-esc: #0f5f59; --amarelo: #ffc83d; --tinta: #182026;
+    --cinza: #5b6670; --fundo: #f6faf9; --branco: #fff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, sans-serif; color: var(--tinta); background: var(--fundo); line-height: 1.45; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 20px; }
+
+  header { background: linear-gradient(160deg, #2dd4bf 0%, var(--verde-esc) 100%); color: var(--branco);
+           padding: 36px 0 64px; text-align: center; border-radius: 0 0 32px 32px; }
+  header img { display: block; margin: 0 auto; width: 96px; height: 96px; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
+  .selo { display: inline-block; margin: 18px 0 12px; background: rgba(255,255,255,.18); padding: 6px 14px;
+          border-radius: 999px; font-weight: 700; font-size: 14px; }
+  h1 { font-weight: 900; font-size: 34px; line-height: 1.1; letter-spacing: -.5px; }
+  h1 em { font-style: normal; color: var(--amarelo); }
+  header p { margin-top: 12px; font-size: 17px; opacity: .95; }
+
+  .cta { display: block; width: 100%; margin-top: 24px; padding: 18px 20px; border-radius: 16px; border: 0;
+         background: var(--amarelo); color: #4a2a00; font: 900 19px Inter, sans-serif; text-decoration: none;
+         text-align: center; box-shadow: 0 8px 0 #d99a00; transition: transform .08s; cursor: pointer; }
+  .cta:active { transform: translateY(4px); box-shadow: 0 4px 0 #d99a00; }
+  .cta small { display: block; font-weight: 600; font-size: 13px; margin-top: 4px; opacity: .8; }
+
+  .cats { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: -26px auto 0; position: relative; }
+  .cats span { background: var(--branco); padding: 10px 14px; border-radius: 999px; font-weight: 700; font-size: 15px;
+               box-shadow: 0 6px 18px rgba(15,95,89,.12); }
+
+  section { padding: 36px 0 8px; }
+  h2 { font-weight: 900; font-size: 24px; margin-bottom: 16px; text-align: center; }
+
+  .beneficios { display: grid; gap: 12px; }
+  .ben { display: flex; gap: 14px; align-items: flex-start; background: var(--branco); padding: 16px; border-radius: 18px;
+         box-shadow: 0 4px 14px rgba(15,95,89,.07); }
+  .ben b { display: block; font-size: 17px; }
+  .ben p { color: var(--cinza); font-size: 15px; }
+  .ico { font-size: 26px; line-height: 1; }
+
+  .ofertas { display: grid; gap: 12px; }
+  .oferta { display: flex; gap: 14px; align-items: center; background: var(--branco); padding: 14px; border-radius: 18px;
+            box-shadow: 0 4px 14px rgba(15,95,89,.07); }
+  .oferta .emoji { width: 56px; height: 56px; border-radius: 14px; background: #e6f7f4; display: grid; place-items: center; font-size: 28px; flex: none; }
+  .oferta b { font-size: 15px; display: block; }
+  .oferta .de { color: var(--cinza); text-decoration: line-through; font-size: 13px; margin-right: 6px; }
+  .oferta .por { color: var(--verde-esc); font-weight: 900; font-size: 18px; }
+  .oferta .off { background: var(--amarelo); color: #4a2a00; font-weight: 800; font-size: 12px; padding: 2px 8px; border-radius: 6px; margin-left: 6px; }
+  .nota { text-align: center; color: var(--cinza); font-size: 13px; margin-top: 10px; }
+
+  .passos { counter-reset: p; display: grid; gap: 10px; }
+  .passo { background: var(--branco); padding: 14px 16px 14px 58px; border-radius: 18px; position: relative; font-weight: 600;
+           box-shadow: 0 4px 14px rgba(15,95,89,.07); }
+  .passo::before { counter-increment: p; content: counter(p); position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+                   width: 30px; height: 30px; border-radius: 50%; background: var(--verde); color: #fff; display: grid; place-items: center; font-weight: 900; }
+
+  details { background: var(--branco); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; box-shadow: 0 4px 14px rgba(15,95,89,.07); }
+  summary { font-weight: 800; cursor: pointer; }
+  details p { color: var(--cinza); margin-top: 8px; font-size: 15px; }
+
+  .final { background: var(--verde-esc); color: var(--branco); text-align: center; padding: 36px 0 44px; margin-top: 28px; border-radius: 32px 32px 0 0; }
+  .final h2 { color: var(--branco); }
+  footer { text-align: center; font-size: 12px; color: #9fb3b0; background: var(--verde-esc); padding: 0 20px 28px; }
+
+  .fixo { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+          background: rgba(246,250,249,.94); backdrop-filter: blur(8px); box-shadow: 0 -6px 20px rgba(0,0,0,.08);
+          transform: translateY(120%); transition: transform .25s; z-index: 5; }
+  .fixo.on { transform: none; }
+  .fixo .cta { margin: 0 auto; max-width: 488px; padding: 14px; font-size: 17px; box-shadow: 0 5px 0 #d99a00; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="logo.png" alt="Ofertas do Mapa">
+    <div class="selo">🔥 Canal grátis no Telegram</div>
+    <h1>Os melhores <em>achadinhos</em> da internet, todo dia no seu celular</h1>
+    <p>A gente garimpa as promoções de verdade e você só escolhe o que quer comprar.</p>
+    <a class="cta" href="https://t.me/ofertasdomapa" data-lead>
+      ENTRAR NO CANAL GRÁTIS
+      <small>Toque e entre direto no Telegram</small>
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cats">
+    <span>🎧 Eletrônicos</span><span>👕 Moda</span><span>💪 Academia</span><span>🏠 Casa</span><span>🥤 Bebidas</span>
+  </div>
+
+  <section>
+    <h2>Por que entrar?</h2>
+    <div class="beneficios">
+      <div class="ben"><span class="ico">✅</span><div><b>Só oferta boa de verdade</b><p>Produtos bem avaliados, com muita venda e desconto real. Nada de "promoção" de mentira.</p></div></div>
+      <div class="ben"><span class="ico">🔕</span><div><b>Sem spam</b><p>Poucas ofertas por dia, só as melhores. Seu celular não vai virar uma bagunça.</p></div></div>
+      <div class="ben"><span class="ico">🛒</span><div><b>Lojas que você já conhece</b><p>Mercado Livre e Shopee. Você compra direto no site oficial, com toda a garantia.</p></div></div>
+      <div class="ben"><span class="ico">💸</span><div><b>100% grátis</b><p>Não custa nada para entrar e você sai quando quiser.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ofertas que já passaram por lá</h2>
+    <div class="ofertas">
+      <div class="oferta"><div class="emoji">🗂️</div><div><b>Kit 25 Organizadores de Acrílico</b><span class="de">R$ 157,55</span><span class="por">R$ 72,99</span><span class="off">-53%</span></div></div>
+      <div class="oferta"><div class="emoji">💄</div><div><b>Organizador de Maquiagem Giratório</b><span class="de">R$ 135,77</span><span class="por">R$ 48,00</span><span class="off">-64%</span></div></div>
+      <div class="oferta"><div class="emoji">🧺</div><div><b>Kit 4 Cestos de Geladeira</b><span class="de">R$ 179,90</span><span class="por">R$ 90,07</span><span class="off">-49%</span></div></div>
+    </div>
+    <p class="nota">Exemplos de ofertas já postadas. Os preços mudam, por isso quem está no canal fica sabendo primeiro.</p>
+  </section>
+
+  <section>
+    <h2>Como funciona</h2>
+    <div class="passos">
+      <div class="passo">Toque no botão e entre no canal (é grátis)</div>
+      <div class="passo">Ative as notificações para não perder nada</div>
+      <div class="passo">Viu algo que gostou? É só tocar no link e comprar</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Dúvidas</h2>
+    <details><summary>É grátis mesmo?</summary><p>Sim. Entrar e ficar no canal não custa nada.</p></details>
+    <details><summary>Preciso ter Telegram?</summary><p>Sim. Se ainda não tem, ao tocar no botão o celular abre a loja de apps para instalar. Leva 1 minuto.</p></details>
+    <details><summary>Vou receber muita mensagem?</summary><p>Não. São poucas ofertas por dia, só as que valem a pena. E dá para silenciar quando quiser.</p></details>
+    <details><summary>As compras são seguras?</summary><p>Você compra direto no Mercado Livre ou na Shopee, com a mesma garantia e proteção de sempre.</p></details>
+  </section>
+</div>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Bora economizar?</h2>
+    <a class="cta" href="https://t.me/ofertasdomapa" data-lead>ENTRAR NO CANAL GRÁTIS<small>t.me/ofertasdomapa</small></a>
+  </div>
+</div>
+<footer>Ofertas do Mapa · Podemos receber comissão pelas compras feitas pelos links, sem custo extra para você.</footer>
+
+<div class="fixo" id="fixo"><a class="cta" href="https://t.me/ofertasdomapa" data-lead>ENTRAR NO CANAL GRÁTIS</a></div>
+
+<script>
+  // Evento "Lead" no clique de qualquer botão de entrar
+  document.querySelectorAll('[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
+    });
+  });
+  // Botão fixo aparece quando o botão do topo sai da tela
+  var topo = document.querySelector('header .cta'), fixo = document.getElementById('fixo');
+  new IntersectionObserver(function (e) { fixo.classList.toggle('on', !e[0].isIntersecting); }).observe(topo);
+</script>
+</body>
+</html>
